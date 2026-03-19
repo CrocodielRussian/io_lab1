@@ -1,1 +1,1 @@
-# io_lab1
+# Assignment 1: Work with input/output without OS
